@@ -3,5 +3,5 @@ if km <= 200:
     preco = km * 0.50
 else:
     preco = km * 0.45
-print(f'Voce esta prestes a fazer uma viagem de {km:.1f}Km.')
-print(f'E o preco da passagem eh de R${preco:.2f}')
+print(f'Voce esta prestes a fazer uma viagem de \033[34m{km:.1f}Km.\033[m')
+print(f'E o preco da passagem eh de R$\033[32m{preco:.2f}\033[m')

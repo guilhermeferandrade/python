@@ -1,7 +1,6 @@
 nome = str(input('Digite seu nome completo: '))
-print(f'Seu nome com todas as letras maiusculas eh: {nome.upper()}')
-print(f'Seu nome com todas as letras minusculas eh: {nome.lower()}')
-print(f'Seu nome tem {len(nome.replace(" ", ""))} letras ao todo')
+print(f'Seu nome com todas as letras maiusculas eh: \033[32m{nome.upper()}\033[m.')
+print(f'Seu nome com todas as letras minusculas eh: \033[33m{nome.lower()}\033[m.')
+print(f'Seu nome tem \033[31m{len(nome.replace(" ", ""))}\033[m letras ao todo.')
 nome_div = nome.split()
-print(f'Seu primeiro nome tem {len(nome_div[0])} letras')
-
+print(f'Seu primeiro nome tem \033[35m{len(nome_div[0])}\033[m letras.')

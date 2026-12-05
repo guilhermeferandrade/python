@@ -11,4 +11,4 @@ if n2 > n1 and n2 > n3:
     maior = n2
 if n3 > n1 and n3 > n2:
     maior = n3
-print(f'O maior numero eh o {maior} e o menor numero eh o {menor}.')
+print(f'O maior numero eh o \033[32m{maior}\033[m e o menor numero eh o \033[31m{menor}\033[m.')
